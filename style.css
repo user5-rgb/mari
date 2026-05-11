@@ -1,0 +1,39 @@
+header{
+    height: 152px;
+    background-color: #FFB9FE ;
+    margin: 25px;
+}
+h1{
+    text-align: center;
+    color: #000000;
+    font-size: 36px;
+}
+main{
+    background-color: #FFB9FE ;
+    height: 350px;
+    display: flex;
+}
+div{
+    background-color: #FFB9FE;
+    width: 239px;
+    height: 271px;
+    justify-content: space-between;
+    margin: 38px;
+    text-align: center;
+    color: #000000 ;
+    font-size: 24px;
+}
+a{
+    text-decoration: none;
+    color:#000000 ;
+    background-color: azure;
+    border-radius: 10px;
+    font-size: 30px;
+}
+footer{
+    height: 66px;
+    font-size: 24px;
+margin: 20px;
+    color: #000000;
+    background-color:#FFB9FE ;
+}
